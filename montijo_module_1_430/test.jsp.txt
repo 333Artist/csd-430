@@ -1,0 +1,11 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<html>
+<head>
+    <title>Tomcat & JSP Test</title>
+</head>
+<body>
+    <h2>Jakarta Tomcat & JSP Success!</h2>
+    <p>Your JSP file is running correctly on Apache Tomcat 9.0.</p>
+    <p><b>Current Server Time:</b> <%= new java.util.Date() %></p>
+</body>
+</html>

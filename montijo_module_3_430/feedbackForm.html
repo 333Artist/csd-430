@@ -1,0 +1,51 @@
+<!--Collects the data using 5 distinct fields and 3 input types-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Experience Feedback Form</title>
+</head>
+<body>
+    <h2>Customer Experience Feedback Form</h2>
+    <p>Please share your feedback regarding your recent dining or bakery experience with us.</p>
+    
+    <!-- Form submits data via POST method to the processing JSP -->
+    <form action="feedbackResult.jsp" method="POST">
+        
+        <!-- Field 1: Text Input -->
+        <label for="customerName"><strong>1. Customer Name:</strong></label><br>
+        <input type="text" id="customerName" name="customerName" required><br><br>
+        
+        <!-- Field 2: Email Input (Text Type) -->
+        <label for="customerEmail"><strong>2. Email Address:</strong></label><br>
+        <input type="email" id="customerEmail" name="customerEmail" required><br><br>
+        
+        <!-- Field 3: Select Dropdown (Type 2) -->
+        <label for="favoriteItem"><strong>3. Favorite Menu Item:</strong></label><br>
+        <select id="favoriteItem" name="favoriteItem">
+            <option value="Signature Bundt Cake">Signature Bundt Cake</option>
+            <option value="Pastry or Treat">Pastry or Treat</option>
+            <option value="Beverage / Coffee">Beverage / Coffee</option>
+            <option value="Other Selection">Other Selection</option>
+        </select><br><br>
+        
+        <!-- Field 4: Radio Buttons (Type 3) -->
+        <label><strong>4. Overall Satisfaction Rating:</strong></label><br>
+        <input type="radio" id="rating5" name="satisfactionRating" value="5 - Excellent" required>
+        <label for="rating5">5 - Excellent</label><br>
+        <input type="radio" id="rating4" name="satisfactionRating" value="4 - Good">
+        <label for="rating4">4 - Good</label><br>
+        <input type="radio" id="rating3" name="satisfactionRating" value="3 - Average">
+        <label for="rating3">3 - Average</label><br>
+        <input type="radio" id="rating1" name="satisfactionRating" value="1 - Poor">
+        <label for="rating1">1 - Poor</label><br><br>
+        
+        <!-- Field 5: Textarea (Type 4) -->
+        <label for="comments"><strong>5. Additional Comments & Feedback:</strong></label><br>
+        <textarea id="comments" name="comments" rows="4" cols="45" placeholder="Share your experience..."></textarea><br><br>
+        
+        <input type="submit" value="Submit Feedback">
+    </form>
+</body>
+</html>

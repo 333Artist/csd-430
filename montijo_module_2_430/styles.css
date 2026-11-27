@@ -1,0 +1,57 @@
+/*Style Css*/
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 40px; 
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.description {
+    color: #7f8c8d;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+th{
+    background-color: #3498db;
+    color:white;
+    font-weight: 600;
+}
+
+tr:hover{
+    background-color: #f8f9fa;
+}
+
+.field-legend {
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #95a5a6;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
